@@ -1,4 +1,7 @@
-# Shulhan Al Khalidy
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.png">
+  <img src="images/banner-light.png" alt="Shulhan Al Khalidy. Extreme rainfall, floods, heat and drought in Indonesia.">
+</picture>
 
 I study how extreme rainfall, flooding, heat and drought affect people in Indonesia. I am an MSc student in Earth Sciences and a Research Assistant in atmospheric science at [Institut Teknologi Bandung](https://www.itb.ac.id/) (ITB), where I also completed my BSc in Meteorology.
 
