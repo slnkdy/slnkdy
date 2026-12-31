@@ -64,10 +64,11 @@ My MSc thesis examines how changes in extreme rainfall and land cover contribute
 
 More on rainfall and climate: [effects of ENSO and the Indian Ocean Dipole on rainfall](https://github.com/slnkdy/enso-iod-rainfall-indonesia), [modes of extreme rainfall](https://github.com/slnkdy/indonesia-extreme-rainfall-modes) and [energy balance models](https://github.com/slnkdy/energy-balance-climate).
 
-### Selected outputs
+### Publications and presentations
 
-- *From risk knowledge to anticipatory governance: Tropical Cyclone Senyar as a stress test of multilevel disaster governance in Sumatra.* E3S Web of Conferences 766, 03011 (2026), co-author. [doi:10.1051/e3sconf/202676603011](https://doi.org/10.1051/e3sconf/202676603011)
-- *Spatially Informed Urban Classification for Assessing Extreme Heat, Extreme Rainfall, and Drought in Indonesia.* Poster, IDRiM 2026, Bali, first author.
+- *From risk knowledge to anticipatory governance: Tropical Cyclone Senyar as a stress test of multilevel disaster governance in Sumatra.* E3S Web of Conferences 766, 03011 (2026). Co-author, presented at ICDM 2026 in Padang. [doi:10.1051/e3sconf/202676603011](https://doi.org/10.1051/e3sconf/202676603011)
+- *Spatially informed urban classification for assessing extreme heat, extreme rainfall, and drought in Indonesia.* Poster, IDRiM 2026, Bali. First author. Based on my BSc thesis ([code and data](https://github.com/slnkdy/indonesia-climate-hazards-urbanisation)).
+- *From disaster impacts to climate resilience: assessing vulnerability to hydrometeorological hazards and preparedness gaps revealed by Tropical Cyclone Senyar in Sumatra.* Talk, ICESD 2026, online. Co-author and presenter.
 
 ### Tools and data
 
