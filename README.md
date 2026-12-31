@@ -70,9 +70,19 @@ More on rainfall and climate: [effects of ENSO and the Indian Ocean Dipole on ra
 - *Spatially informed urban classification for assessing extreme heat, extreme rainfall, and drought in Indonesia.* Poster, IDRiM 2026, Bali. First author. Based on my BSc thesis ([code and data](https://github.com/slnkdy/indonesia-climate-hazards-urbanisation)).
 - *From disaster impacts to climate resilience: assessing vulnerability to hydrometeorological hazards and preparedness gaps revealed by Tropical Cyclone Senyar in Sumatra.* Talk, ICESD 2026, online. Co-author and presenter.
 
-### Tools and data
+### Skills
 
-I work mainly in Python (xarray, GeoPandas, rasterio, Matplotlib, Jupyter), with QGIS and Google Earth Engine for spatial analysis. The data I use most are CHIRPS, CHIRTS, ERA5, Sentinel-1 and Sentinel-2.
+| Area | Tools and methods |
+|---|---|
+| Climate data analysis | Python (NumPy, pandas, xarray, SciPy, Matplotlib, Cartopy), NetCDF and Zarr, GrADS |
+| GIS and remote sensing | QGIS, GeoPandas, rasterio, Google Earth Engine (basic) |
+| Statistics and machine learning | Regression, principal component analysis, bootstrap intervals, neural networks and boosted trees (scikit-learn) |
+| Climate risk | Extreme heat, rainfall and drought indices (ETCCDI, SPI), attribution with CMIP6, hazard, exposure and vulnerability mapping |
+| Hydrology | Flood forecasting and verification (NSE, false alarms), HEC-RAS, WMS-GSSHA |
+| Data | CMIP6, ERA5, CHIRPS, CHIRTS, Landsat, Sentinel-1 and Sentinel-2, MODIS, station and river discharge records |
+| Also used | Git and Jupyter, with basic LaTeX, R and Fortran |
+
+I speak Indonesian and Acehnese as native languages and work in English.
 
 ### Contact
 
