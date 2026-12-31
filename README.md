@@ -20,4 +20,4 @@ I work mainly in Python (xarray, GeoPandas, rasterio, Matplotlib, Jupyter), with
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/shulhan-al) · [halo.shulhan@gmail.com](mailto:halo.shulhan@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/shulhan-al) · [shulhan.alkhalidy02@gmail.com](mailto:shulhan.alkhalidy02@gmail.com)
