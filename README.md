@@ -3,13 +3,11 @@
   <img src="images/banner-light.png" alt="Shulhan Al Khalidy. Extreme rainfall, floods, heat and drought in Indonesia.">
 </picture>
 
-I study how extreme rainfall, flooding, heat and drought affect people in Indonesia. I am an MSc student in Earth Sciences and a Research Assistant in atmospheric science at [Institut Teknologi Bandung](https://www.itb.ac.id/) (ITB), where I also completed my BSc in Meteorology.
+I study extreme rainfall, flooding, heat and drought in Indonesia and how they affect people. I am an MSc student in Earth Sciences at [Institut Teknologi Bandung](https://www.itb.ac.id/) (ITB), where I also completed my BSc in Meteorology and work as a Research Assistant in atmospheric science.
 
-### What I work on
+### Current work
 
-- **MSc thesis (in progress):** how changes in extreme rainfall and land cover contribute to flooding in the Tamiang watershed, Aceh, after Tropical Cyclone Senyar in 2025
-- **BSc thesis:** extreme heat, extreme rainfall and drought across 511 Indonesian districts, compared by degree of urbanisation
-- **Research at ITB:** hydrometeorological hazards, climate risk and flood early warning
+My MSc thesis examines how changes in extreme rainfall and land cover contribute to flooding in the Tamiang watershed, Aceh, after Tropical Cyclone Senyar in 2025. For my BSc thesis I compared extreme heat, extreme rainfall and drought across 511 Indonesian districts by degree of urbanisation. My research at ITB covers hydrometeorological hazards, climate risk and flood early warning.
 
 ### Selected outputs
 
@@ -18,9 +16,7 @@ I study how extreme rainfall, flooding, heat and drought affect people in Indone
 
 ### Tools and data
 
-- **Python:** xarray, GeoPandas, rasterio, Matplotlib, Jupyter
-- **GIS and remote sensing:** QGIS, Google Earth Engine
-- **Climate data:** CHIRPS, CHIRTS, ERA5, Sentinel-1 and Sentinel-2
+I work mainly in Python (xarray, GeoPandas, rasterio, Matplotlib, Jupyter), with QGIS and Google Earth Engine for spatial analysis. The data I use most are CHIRPS, CHIRTS, ERA5, Sentinel-1 and Sentinel-2.
 
 ### Contact
 
